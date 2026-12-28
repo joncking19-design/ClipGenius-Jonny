@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: clipgenius-jonny
+    runtime: docker
+    plan: standard
+    region: ohio
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    envVars:
+      - key: CLIPGENIUS_DATA
+        value: /data
+      - key: WHISPER_MODEL
+        value: small
+      - key: WHISPER_DEVICE
+        value: cpu
+      - key: WHISPER_COMPUTE_TYPE
+        value: int8
+    disk:
+      name: clipgenius-data
+      mountPath: /data
+      sizeGB: 20

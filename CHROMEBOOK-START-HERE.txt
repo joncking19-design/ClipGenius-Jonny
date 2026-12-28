@@ -1,0 +1,16 @@
+CLIPGENIUS-JONNY — CHROMEBOOK QUICK START
+
+You can use the website in Chrome on your Chromebook. The video processing should run in the cloud, not on the Chromebook.
+
+1. Extract this ZIP.
+2. Create a PRIVATE GitHub repository named clipgenius-jonny.
+3. Upload the CONTENTS of the clipgenius-jonny folder to the repository root. Do not upload only the ZIP.
+4. In Render, choose New > Blueprint and connect that GitHub repository.
+5. Deploy the render.yaml blueprint. It configures a paid Standard Docker service and 20 GB persistent disk. Check Render's current charges before confirming.
+6. Open the HTTPS URL Render gives you in Chrome. Bookmark it. This is your ClipGenius website.
+
+No Chromebook Linux installation is required. Keep the repository private. Do not use this starter as a public multi-user service; it does not yet have user accounts or job isolation.
+
+Only process videos you own or have permission to download, edit, and republish. Follow YouTube's Terms of Service and copyright law.
+
+More detailed instructions are in README.md under “Chromebook setup”.
